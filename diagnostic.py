@@ -2,8 +2,8 @@
 """Mini-outil de diagnostic réseau pour le projet BTS CIEL."""
 
 ADRESSE_IP = "192.168.10.20"
-MASQUE = None  # TODO : remplace None par "255.255.255.0"
-
+MASQUE = "255.255.255.0"  # TODO : remplace None par "255.255.255.0"
+PASSERELLE = "192.168.10.1"
 
 def afficher_config():
     print("Adresse IP :", ADRESSE_IP)
@@ -12,4 +12,3 @@ def afficher_config():
 
 if __name__ == "__main__":
     afficher_config()
-
